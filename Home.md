@@ -10,5 +10,5 @@ Vad som ingår
 * Mongo: databas
 * Mongoos: databasmappning
 * Karma: testrunner
-* Angular: mv
+* Angular2: webramverk
 
