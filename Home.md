@@ -5,6 +5,7 @@ Komma igång:
 * Installera alla beroenden med npm install (läsas automatiskt från package.json)
 * Installera alla resurser med npm run bower install
 
+Vad som ingår
 * Bower: Används för att hantera resurser såsom angular
 * Express: webserver
 * Mongo: databas
