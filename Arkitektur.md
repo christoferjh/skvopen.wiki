@@ -7,3 +7,7 @@ Systemet kan bestå av följande tjänster
 * Hämta inkomst o adress (om vi har tid)
 
 
+Frontend ska göra följande
+* 
+
+
