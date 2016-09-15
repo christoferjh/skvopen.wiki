@@ -24,6 +24,8 @@ Vad som ingår
 För att beräkna ut din skatt: 
 HTTP-GET
 localhost:23000/skv-api/{INKOMST},{KOMMUN},{FÖRSAMLING}
+alternativ
+localhost:23000/skv-api/{INKOMST},{KOMMUN}
 
 Så om du tjänar 35000, bor i Nacka och är i församlingen Boo så blir URL:en
 localhost:23000/skv-api/35000,Nacka,Boo
