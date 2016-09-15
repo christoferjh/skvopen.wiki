@@ -28,4 +28,9 @@ localhost:23000/skv-api/{INKOMST},{KOMMUN},{FÖRSAMLING}
 Så om du tjänar 35000, bor i Nacka och är i församlingen Boo så blir URL:en
 localhost:23000/skv-api/35000,Nacka,Boo
 
+Detta kommer att returna ett JSON-objekt{grundavdrag: X , "tot"; X, "statlig": X, "totManad": X}
+
+
+
+
 
