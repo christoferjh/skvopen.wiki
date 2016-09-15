@@ -34,6 +34,6 @@ Detta kommer att returna ett JSON-objekt{grundavdrag: X , "tot"; X, "statlig": X
 
 >http://skv-dev.chjh.eu/010/skv-api/monad/21000/NACKA  
 >http://skv-dev.chjh.eu/010/skv-api/ar/252000/NACKA  
-ger    {"grundavdrag":18738,"landstingsskatt":273,"kommunskatt":421,"tot":694,"statlig":0,"totManad":57}
+ger    {"grundavdrag":22688,"landstingsskatt":27700,"kommunskatt":42720,"tot":70420,"statlig":0,"totManad":5868}
 
 
