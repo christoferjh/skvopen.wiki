@@ -33,6 +33,6 @@ localhost:23000/skv-api/35000,NACKA,BOO
 Detta kommer att returna ett JSON-objekt{grundavdrag: X , "tot"; X, "statlig": X, "totManad": X}
 
 >http://skv-dev.chjh.eu/010/skv-api/21000/NACKA 
-ger    {"grundavdrag":18738.899999999998,"landstingsskatt":273.14088000000027,"kommunskatt":421.2429300000004,"tot":694.3838100000007,"statlig":0,"totManad":57.86531750000006}
+ger    {"grundavdrag":18738.899999999998,"landstingsskatt":273,"kommunskatt":421,"tot":694,"statlig":0,"totManad":57}
 
 
