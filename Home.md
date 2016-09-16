@@ -37,3 +37,7 @@ Detta kommer att returna ett JSON-objekt{grundavdrag: X , "tot"; X, "statlig": X
 ger    {"jobbskatteavdrag":10158,"grundavdrag":22688,"landstingsskatt":27700,"kommunskatt":42720,"tot":60262,"statlig":0,"totManad":5021}
 
 
+---
+localhost:23000/livskvalitet returnar ett flertal JSON objekt. Ett exempel är :
+
+{"diff_totManad":{"omvandlat":"true","kr":374,"antalvaror":{"hamburgare":{"vara":{"pris":54,"namn":"Hamburgare","namnPlural":"Hamburgare"},"antal":6,"kostnad":324},"sodaburk":{"vara":{"pris":10,"namn":"Läskburk","namnPlural":"Läskburkar"},"antal":5,"kostnad":50},"descr":" 6 Hamburgare, 5 Läskburkar,"}},"diff_Kommunalskatt":{"omvandlat":"true","kr":373.9166666666667,"antalvaror":{"hamburgare":{"vara":{"pris":54,"namn":"Hamburgare","namnPlural":"Hamburgare"},"antal":6,"kostnad":324},"sodaburk":{"vara":{"pris":10,"namn":"Läskburk","namnPlural":"Läskburkar"},"antal":4,"kostnad":40},"godisnapp":{"vara":{"pris":1,"namn":"Godisnapp","namnPlural":"Godisnappar"},"antal":9,"kostnad":9},"descr":" 6 Hamburgare, 4 Läskburkar, 9 Godisnappar,"}},"diff_tot":{"omvandlat":"true","kr":4487,"antalvaror":{"solresa":{"vara":{"pris":4000,"namn":"Solresa","namnPlural":"Solresor"},"antal":1,"kostnad":4000},"hamburgare":{"vara":{"pris":54,"namn":"Hamburgare","namnPlural":"Hamburgare"},"antal":9,"kostnad":486},"godisnapp":{"vara":{"pris":1,"namn":"Godisnapp","namnPlural":"Godisnappar"},"antal":1,"kostnad":1},"descr":" En Solresa, 9 Hamburgare, En Godisnapp,"}},"isBetter":false}
